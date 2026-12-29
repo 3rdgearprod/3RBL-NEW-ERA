@@ -1,4 +1,4 @@
-const TOTAL_SEASONS = 14;
+const TOTAL_SEASONS = 15;
 const stage = document.getElementById('season-stage');
 
 function setActiveSeason(season) {
@@ -47,7 +47,7 @@ function showTab(season, tab, btn) {
 
 function seasonFromHash() {
   const match = location.hash.match(/^#season-(\d+)$/i);
-  return match ? Number(match[1]) : 14;
+  return match ? Number(match[1]) : 15;
 }
 
 window.addEventListener('hashchange', () => {
