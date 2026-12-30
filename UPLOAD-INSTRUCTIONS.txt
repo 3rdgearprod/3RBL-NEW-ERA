@@ -1,0 +1,4 @@
+Upload both files to GitHub:
+1) index.html -> repository root (replace existing)
+2) 3rbl-2026-discord-preview-v2.jpg -> assets/images/ (new file)
+Commit both changes together. Then test the homepage URL in Discord with ?preview=2026v2 appended.
